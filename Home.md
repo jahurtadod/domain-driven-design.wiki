@@ -2,5 +2,6 @@ Nombre: Jorge Alcivar Hurtado Duarte
 
 ## [[Domain Driven Design]]
 ### [[Modelo de dominio]]
-### [[Ubiquitous Language]]
+### [[Strategic Design]]
+### [[Tactical Design]]
 ## [[Bibliografía]]
