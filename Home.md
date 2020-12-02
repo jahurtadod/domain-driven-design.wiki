@@ -1,1 +1,4 @@
-Nombre: Jorge HUrtado
+Nombre: Jorge Alcivar Hurtado Duarte
+
+### Domain Driven Design
+
