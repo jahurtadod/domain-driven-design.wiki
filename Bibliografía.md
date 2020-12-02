@@ -1,0 +1,1 @@
+Vernon, V. (2013). Implementing domain-driven design. Addison-Wesley.
