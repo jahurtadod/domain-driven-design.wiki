@@ -4,4 +4,5 @@ Nombre: Jorge Alcivar Hurtado Duarte
 ### [[Modelo de dominio]]
 ### [[Strategic Design]]
 ### [[Tactical Design]]
+### [[Acceleration and Management Tools]]
 ## [[Bibliografía]]
